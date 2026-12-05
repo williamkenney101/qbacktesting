@@ -1,13 +1,3 @@
-"""
-Parameter sensitivity test for vol targeting.
-
-Runs vol_target at many different volatility targets (6% to 24%) in two
-periods and checks whether it beats buy and hold across the range, or only
-near the 12% I happened to pick. Needs qbot.py in the same folder.
-
-Run:  python sensitivity.py
-"""
-
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
