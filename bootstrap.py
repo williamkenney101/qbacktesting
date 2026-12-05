@@ -1,13 +1,3 @@
-"""
-Bootstrap test: is vol targeting's edge over buy and hold real, or could it be luck?
-
-Idea: history only happened once, so we make thousands of "alternate histories"
-by shuffling chunks of real trading days, run both strategies on each one, and
-see how often vol targeting still wins. Needs qbot.py in the same folder.
-
-Run:  python bootstrap.py
-"""
-
 import numpy as np
 import matplotlib.pyplot as plt
 import qbot
